@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Vulneravel Test</title></head>
+<body>
+  <h2>Teste vulnerável (local)</h2>
+  <div id="result">Resultado: </div>
+  <script>
+    // força a injeção direto (sem passar por escape)
+    document.getElementById('result').innerHTML += "<script>alert('vulneravel')</" + "script>";
+  </script>
+</body>
+</html>
